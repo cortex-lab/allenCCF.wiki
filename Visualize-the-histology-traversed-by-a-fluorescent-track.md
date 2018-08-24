@@ -1,0 +1,1 @@
+Visualize the histology traversed by a fluorescent track
