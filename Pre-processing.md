@@ -1,0 +1,1 @@
+Go from an unprocessed image of many brain slices, to a folder of nice-looking, properly oriented, and ordered brain slice images (skip if you already have this)
