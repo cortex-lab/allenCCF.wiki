@@ -1,0 +1,1 @@
+Find slices in the reference atlas that correspond to slices from histology images.
