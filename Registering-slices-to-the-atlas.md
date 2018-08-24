@@ -1,0 +1,1 @@
+Transform the histology image and overlay it with the reference atlas
