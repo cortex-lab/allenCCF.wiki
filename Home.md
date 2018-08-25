@@ -1,6 +1,8 @@
 Welcome to the allenCCF wiki!
 ***
-This guide explains how to use our GUI-based tool in MATLAB, which uses manual input to visualize fluorescent tracks from brain slices in a precise and flexible manner. This can be done by following the following steps:
+This guide explains how to use our GUI-based tool in MATLAB, which uses manual input to visualize fluorescent tracks from brain slices in a precise and flexible manner. 
+
+This can be done by following the following steps:
 
 1. [Requirements](https://github.com/cortex-lab/allenCCF/wiki/1.-Requirements)
 2. [Pre-processing histology images](https://github.com/cortex-lab/allenCCF/wiki/2.-Pre-processing)
