@@ -9,8 +9,8 @@ This can be done by following the following steps:
 3. [Navigating in the reference atlas](https://github.com/cortex-lab/allenCCF/wiki/3.-Navigating-in-the-reference-atlas)
 4. [Registering slices to the atlas](https://github.com/cortex-lab/allenCCF/wiki/4.-Registering-slices-to-the-atlas)
 5. [Selecting regions of interest](https://github.com/cortex-lab/allenCCF/wiki/5.-Selecting-regions-of-interest)
-6. [Visualize & analyze brain regions traversed by an electrode](https://github.com/cortex-lab/allenCCF/wiki/6.-Visualize-&-analyze-brain-regions-traversed-by-an-electrode)
-7. [Visualize & analyze other types of regions of interest such as labelled cells](https://github.com/cortex-lab/allenCCF/wiki/7.-Visualize-&-analyze-other-types-of-regions-of-interest)
+6. [Visualize brain regions traversed by an electrode](https://github.com/cortex-lab/allenCCF/wiki/6.-Visualize-brain-regions-traversed-by-an-electrode)
+7. [Analyze other types of regions of interest such as labelled cells](https://github.com/cortex-lab/allenCCF/wiki/7.-Analyze-other-types-of-regions-of-interest)
 
 ***
 
