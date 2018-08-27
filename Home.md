@@ -15,5 +15,6 @@ This can be done by following the following steps:
 ***
 
 ![](https://github.com/philshams/allenCCF/blob/philip/brain_probes.jpg)
-![](https://github.com/philshams/allenCCF/blob/philip/slice_probe.jpg)
 ![](https://github.com/philshams/allenCCF/blob/philip/register_5.jpg)
+![](https://github.com/philshams/allenCCF/blob/philip/slice_probe.jpg)
+
