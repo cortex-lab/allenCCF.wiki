@@ -11,7 +11,7 @@ This can be done by following the following steps:
 5. [Selecting regions of interest](https://github.com/cortex-lab/allenCCF/wiki/5.-Selecting-regions-of-interest)
 6. [Visualize brain regions traversed by an electrode](https://github.com/cortex-lab/allenCCF/wiki/6.-Visualize-brain-regions-traversed-by-an-electrode)
 7. [Analyze other types of ROIs such as labelled cells](https://github.com/cortex-lab/allenCCF/wiki/7.-Analyze-other-types-of-regions-of-interest)
-7. [Find the electrode insertion angle to target brain regions of interest](https://github.com/cortex-lab/allenCCF/wiki/8.-Find-electrode-insertion-angle-that-targets-a-desired-trajectory)
+7. [Find the electrode insertion angle to target brain regions of interest](https://github.com/cortex-lab/allenCCF/wiki/8.-Find-the-electrode-insertion-angle-to-target-brain-regions-of-interest)
 
 ***
 
